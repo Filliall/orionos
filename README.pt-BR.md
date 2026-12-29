@@ -98,5 +98,5 @@ Seguimos evoluindo continuamente o Orion OS e os demais produtos do ecossistema 
 
 ---
 
-Criado e mantido por **Fabio Dutra Lopes** (`Filliall`).  
+Desenvolvido e mantido por **QuarksApps Teams**.  
 *Orion OS — Rápido. Fluido. Independente. Feito para o seu dia a dia.*
