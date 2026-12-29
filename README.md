@@ -64,9 +64,9 @@ You are free to **use, copy, modify, merge, publish, and distribute** this proje
 
 ## Links
 
-- **Website:** https://www.quarkapps.com.br/
-- **Documentation:** https://www.quarkapps.com.br/
-- **Support:** https://www.quarkapps.com.br/
+- **Website:** https://orionos.com.br/
+- **Documentation:** https://orionos.com.br/
+- **Support:** https://quarksapps.com/
 - **GitHub:** https://github.com/Filliall/orionos
 
 ---
