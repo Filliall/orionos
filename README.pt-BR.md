@@ -52,7 +52,6 @@ Um dos grandes diferenciais do Orion OS é o **Orion App** — pensado para desc
 | [`zenith-de`](https://github.com/Filliall/zenith-de) | Ambiente gráfico Zenith DE (Wayland) |
 | [`orion-pkg`](https://github.com/Filliall/orion-pkg) | Gerenciador de pacotes do Orion OS |
 | [`orion-lang`](https://github.com/Filliall/orion-lang) | Linguagem de programação voltada para software confiável e eficiente |
-| [`orion-os-de`](https://github.com/Filliall/orion-os-de) | Ambiente de desktop do Orion OS (`orionde`) |
 | [`neuro-grid-theme`](https://github.com/Filliall/neuro-grid-theme) | Tema para KDE 6 |
 
 ## Releases e Verificação
