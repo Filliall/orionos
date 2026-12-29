@@ -96,5 +96,5 @@ You are free to **use, copy, modify, merge, publish, and distribute** this proje
 
 ---
 
-Created and maintained by **Fabio Dutra Lopes** (`Filliall`).  
+Developed and maintained by **QuarksApps Teams**.  
 *Orion OS — Fast. Fluid. Independent. Built for your everyday life.*
