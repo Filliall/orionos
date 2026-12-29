@@ -11,6 +11,7 @@ Built for real daily use: **work, gaming, creative editing, communication, devel
 - **Ready for Work & Creation**: Full productivity and creative workflows out of the box — documents, spreadsheets, digital painting, video/audio editing, and complete development toolchains (Java, Python, Qt6, VS Code, native compilers).
 - **Ready for Gaming**: Built with gaming performance in mind, with compatibility layers and modern launchers ready to run your library smoothly (GE-Proton, Heroic, Epic Games Launcher, and native Linux titles).
 - **Communication & Everyday Use**: Seamless browsing, messaging, and remote collaboration with your daily tools (Orion Browser, Discord, AnyDesk, and modern web apps) working as a dependable daily companion.
+- **Orion App**: A unified app & package manager designed to make installing the vast majority of packages simple and effortless — bringing the software you need straight to your desktop without friction.
 - **Security & Control**: Lean system footprint, transparent structure, signed releases (`SHA-256` + GPG manifests), and full ownership of your machine — no bloat, no forced telemetry, no surprises.
 
 ## Architecture Overview
@@ -22,11 +23,15 @@ Orion OS 3.0.1 (Zenith Edition)
 ├── Kernel       Linux 7.4.0-orion-os (x86_64, custom-built)
 ├── Init         SysVinit (Pure64, lean and predictable)
 ├── Desktop      Zenith DE (Wayland session)
-├── Packages     orion-pkg
+├── Packages     orion-pkg & Orion App (unified software installation)
 ├── Toolchain    orion-toolchain (native compilers & dev stack)
 ├── Browser      Orion Browser
 └── Releases     Signed ISO images with SHA-256 manifests & GPG keys
 ```
+
+## Orion App
+
+One of the standout features of Orion OS is **Orion App** — built to simplify daily software management and install the vast majority of the packages you need in one place. Even on an independent Linux system built from scratch, installing, updating, and managing apps stays practical, fast, and accessible for everyone.
 
 ## Built For
 
