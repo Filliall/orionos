@@ -82,7 +82,7 @@ Official releases are distributed with checksum manifests (`*.sha256`) and detac
 
 This project is licensed under the **[MIT License](LICENSE)**.
 
-You are free to **use, copy, modify, merge, publish, and distribute** this project, provided that you keep the original copyright notice and attribution reference (**Orion OS — Fabio Dutra Lopes / Filliall**).
+You are free to **use, copy, modify, merge, publish, and distribute** this project, provided that you keep the original copyright notice and attribution reference (**Orion OS — QuarksApps Teams**).
 
 > *Third-party components included in the operating system (such as the Linux kernel, GNU tools, Qt, and other packages) remain governed by their own respective licenses.*
 
