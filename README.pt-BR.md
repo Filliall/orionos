@@ -66,9 +66,9 @@ Seguimos evoluindo continuamente o Orion OS e os demais produtos do ecossistema 
 
 ## Links
 
-- **Site:** https://www.quarkapps.com.br/
-- **Documentação:** https://www.quarkapps.com.br/
-- **Suporte:** https://www.quarkapps.com.br/
+- **Site:** https://orionos.com.br/
+- **Documentação:** https://orionos.com.br/
+- **Suporte:** https://quarksapps.com/
 - **GitHub:** https://github.com/Filliall/orionos
 
 ---
