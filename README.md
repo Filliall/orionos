@@ -1,5 +1,7 @@
 # Orion OS
 
+**English** | [Português (BR)](README.pt-BR.md)
+
 **Orion OS** is an independent, general-purpose Linux operating system built from scratch — engineered for speed, fluidity, stability, and everyday reliability. It is not derived from any other distribution, and it is designed to be a serious, ready-to-use system that gets out of your way and helps you get things done.
 
 Built for real daily use: **work, gaming, creative editing, communication, development, and security** — all in one fast, clean environment.
@@ -51,6 +53,14 @@ Orion OS 3.0.1 (Zenith Edition)
 ## Releases & Verification
 
 Official releases are distributed with checksum manifests (`*.sha256`) and detached cryptographic signatures (`*.asc` / `*.sig`) so every user can verify image integrity before installing.
+
+## License
+
+This project is licensed under the **[MIT License](LICENSE)**.
+
+You are free to **use, copy, modify, merge, publish, and distribute** this project, provided that you keep the original copyright notice and attribution reference (**Orion OS — Fabio Dutra Lopes / Filliall**).
+
+> *Third-party components included in the operating system (such as the Linux kernel, GNU tools, Qt, and other packages) remain governed by their own respective licenses.*
 
 ## Links
 
