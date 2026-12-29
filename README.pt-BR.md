@@ -82,7 +82,7 @@ As versões oficiais são distribuídas com manifestos de soma de verificação 
 
 Este projeto é distribuído sob a **[Licença MIT](LICENSE)**.
 
-Você tem liberdade para **usar, copiar, modificar, mesclar, publicar e distribuir** este projeto (inclusive em trabalhos derivados), **desde que mantenha a referência e os créditos à origem** (**Orion OS — Fabio Dutra Lopes / Filliall** e o aviso de licença original).
+Você tem liberdade para **usar, copiar, modificar, mesclar, publicar e distribuir** este projeto (inclusive em trabalhos derivados), **desde que mantenha a referência e os créditos à origem** (**Orion OS — QuarksApps Teams** e o aviso de licença original).
 
 Seguimos evoluindo continuamente o Orion OS e os demais produtos do ecossistema — créditos mantidos ajudam a fortalecer a comunidade e o desenvolvimento do projeto.
 
