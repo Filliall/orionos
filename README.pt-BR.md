@@ -1,6 +1,18 @@
-# Orion OS
+<p align="center">
+  <img src="assets/orion-os-logo.jpg" alt="Orion OS" width="220" />
+</p>
 
-[English](README.md) | **Português (BR)**
+<h1 align="center">Orion OS</h1>
+
+<p align="center">
+  <a href="README.md">English</a> | <strong>Português (BR)</strong>
+</p>
+
+<p align="center">
+  <a href="https://sourceforge.net/projects/orion-os/files/3.0.2/">
+    <img src="https://img.shields.io/badge/Baixar_Orion_OS_3.0.2-SourceForge-FF6600?style=for-the-badge&logo=sourceforge&logoColor=white" alt="Baixar Orion OS 3.0.2 no SourceForge" />
+  </a>
+</p>
 
 O **Orion OS** é um sistema operacional Linux independente, de uso geral e construído do zero — projetado para oferecer **rapidez, fluidez, estabilidade e confiabilidade** no dia a dia. Ele não é derivado de nenhuma outra distribuição e foi feito para ser um sistema sério, pronto para uso, que facilita a sua rotina sem atrapalhar o seu trabalho.
 
@@ -56,6 +68,14 @@ Um dos grandes diferenciais do Orion OS é o **Orion App** — pensado para desc
 
 ## Releases e Verificação
 
+Baixe a versão mais recente no SourceForge:
+
+<p>
+  <a href="https://sourceforge.net/projects/orion-os/files/3.0.2/">
+    <img src="https://img.shields.io/badge/SourceForge-Baixar_3.0.2-FF6600?style=for-the-badge&logo=sourceforge&logoColor=white" alt="Baixar Orion OS 3.0.2 no SourceForge" />
+  </a>
+</p>
+
 As versões oficiais são distribuídas com manifestos de soma de verificação (`*.sha256`) e assinaturas criptográficas destacadas (`*.asc` / `*.sig`), permitindo que qualquer pessoa verifique a integridade da imagem antes de instalar.
 
 ## Licença
@@ -70,6 +90,7 @@ Seguimos evoluindo continuamente o Orion OS e os demais produtos do ecossistema 
 
 ## Links
 
+- **Download (SourceForge):** https://sourceforge.net/projects/orion-os/files/3.0.2/
 - **Site:** https://orionos.com.br/
 - **Documentação:** https://orionos.com.br/
 - **Suporte:** https://quarksapps.com/
