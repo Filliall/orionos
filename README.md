@@ -52,7 +52,6 @@ One of the standout features of Orion OS is **Orion App** — built to simplify 
 | [`zenith-de`](https://github.com/Filliall/zenith-de) | Zenith DE desktop environment (Wayland) |
 | [`orion-pkg`](https://github.com/Filliall/orion-pkg) | Package management for Orion OS |
 | [`orion-lang`](https://github.com/Filliall/orion-lang) | Programming language for building reliable and efficient software |
-| [`orion-os-de`](https://github.com/Filliall/orion-os-de) | Orion OS desktop environment (`orionde`) |
 | [`neuro-grid-theme`](https://github.com/Filliall/neuro-grid-theme) | KDE 6 desktop theme |
 
 ## Releases & Verification
