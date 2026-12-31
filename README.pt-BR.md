@@ -78,6 +78,19 @@ Baixe a versão mais recente no SourceForge:
 
 As versões oficiais são distribuídas com manifestos de soma de verificação (`*.sha256`) e assinaturas criptográficas destacadas (`*.asc` / `*.sig`), permitindo que qualquer pessoa verifique a integridade da imagem antes de instalar.
 
+## Fontes Oficiais e Política de Marca
+
+As imagens ISO oficiais do **Orion OS** são distribuídas **exclusivamente** por meio de:
+
+- **Site Oficial:** https://orionos.com.br/
+- **SourceForge Oficial:** https://sourceforge.net/projects/orion-os/
+- **DistroWatch** e suas referências oficiais que apontem para os canais acima
+
+> **Aviso Importante:**
+> - Terceiros **não estão autorizados** a publicar builds ou ISOs modificadas/não oficiais utilizando o nome **Orion OS**, nomes de edições ou o logo oficial.
+> - Cópias baixadas fora dos canais oficiais **não recebem suporte, atualizações, correções de segurança nem novidades**.
+> - A **QuarksApps Teams** **não se responsabiliza** por riscos de segurança, danos ou problemas causados por qualquer ISO do Orion OS obtida fora dos links oficiais listados acima.
+
 ## Licença
 
 Este projeto é distribuído sob a **[Licença MIT](LICENSE)**.
